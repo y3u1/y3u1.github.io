@@ -1,0 +1,9 @@
+baseURL = 'https://y3u1.github.io/'
+theme = 'blowfish'
+defaultContentLanguage = 'zh-cn'
+timeZone = 'Asia/Shanghai'
+hasCJKLanguage = true
+enableRobotsTXT = true
+
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']

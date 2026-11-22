@@ -1,0 +1,14 @@
+colorScheme = 'blowfish'
+autoSwitchAppearance = true
+enableSearch = true
+enableCodeCopy = true
+mainSections = ['posts']
+
+[homepage]
+  layout = 'page'
+  showRecent = true
+  showRecentItems = 5
+
+[article]
+  showAuthor = false
+  showTableOfContents = true
